@@ -52,8 +52,8 @@
       "hulkenberg"
     ],
     "fastestLap": "verstappen",
-    "fastestPitStop": "astonmartin",
-    "driverOfTheDay": "verstappen"
+    "driverOfTheDay": "verstappen",
+    "fastestPitStop": "astonmartin"
   },
   {
     "round": 2,
@@ -98,17 +98,6 @@
       "ocon",
       "perez"
     ],
-    "dnfs": [
-      "verstappen",
-      "alonso",
-      "stroll",
-      "piastri",
-      "norris",
-      "bortoletto",
-      "albon"
-    ],
-    "fastestLap": "antonelli",
-    "fastestPitStop": "ferrari",
     "sprint": [
       "russell",
       "leclerc",
@@ -130,7 +119,18 @@
       "stroll",
       "perez"
     ],
-    "driverOfTheDay": "antonelli"
+    "dnfs": [
+      "verstappen",
+      "alonso",
+      "stroll",
+      "piastri",
+      "norris",
+      "bortoletto",
+      "albon"
+    ],
+    "fastestLap": "antonelli",
+    "driverOfTheDay": "antonelli",
+    "fastestPitStop": "ferrari"
   },
   {
     "round": 3,
@@ -185,8 +185,8 @@
       "bearman"
     ],
     "fastestLap": "antonelli",
-    "fastestPitStop": "ferrari",
-    "driverOfTheDay": "piastri"
+    "driverOfTheDay": "piastri",
+    "fastestPitStop": "ferrari"
   },
   {
     "round": 4,
@@ -234,14 +234,6 @@
       "stroll",
       "bottas"
     ],
-    "dnfs": [
-      "hulkenberg",
-      "lawson",
-      "gasly",
-      "hadjar"
-    ],
-    "fastestLap": "norris",
-    "fastestPitStop": "cadillac",
     "sprint": [
       "norris",
       "piastri",
@@ -263,7 +255,15 @@
       "albon",
       "bottas"
     ],
-    "driverOfTheDay": "verstappen"
+    "dnfs": [
+      "hulkenberg",
+      "lawson",
+      "gasly",
+      "hadjar"
+    ],
+    "fastestLap": "norris",
+    "driverOfTheDay": "verstappen",
+    "fastestPitStop": "cadillac"
   },
   {
     "round": 5,
@@ -309,16 +309,6 @@
       "stroll",
       "bottas"
     ],
-    "dnfs": [
-      "perez",
-      "norris",
-      "russell",
-      "alonso",
-      "albon",
-      "lindblad"
-    ],
-    "fastestLap": "antonelli",
-    "fastestPitStop": "mclaren",
     "sprint": [
       "russell",
       "norris",
@@ -342,7 +332,17 @@
       "gasly",
       "hadjar"
     ],
-    "driverOfTheDay": "hamilton"
+    "dnfs": [
+      "perez",
+      "norris",
+      "russell",
+      "alonso",
+      "albon",
+      "lindblad"
+    ],
+    "fastestLap": "antonelli",
+    "driverOfTheDay": "hamilton",
+    "fastestPitStop": "mclaren"
   },
   {
     "round": 6,
@@ -397,8 +397,8 @@
       "verstappen"
     ],
     "fastestLap": "antonelli",
-    "fastestPitStop": "rb",
-    "driverOfTheDay": "antonelli"
+    "driverOfTheDay": "antonelli",
+    "fastestPitStop": "rb"
   },
   {
     "round": 7,
@@ -508,8 +508,8 @@
       "bottas"
     ],
     "fastestLap": "antonelli",
-    "fastestPitStop": "ferrari",
-    "driverOfTheDay": "verstappen"
+    "driverOfTheDay": "verstappen",
+    "fastestPitStop": "ferrari"
   },
   {
     "round": 9,
@@ -558,13 +558,6 @@
       "alonso",
       "stroll"
     ],
-    "dnfs": [
-      "verstappen",
-      "albon",
-      "hulkenberg"
-    ],
-    "fastestLap": "antonelli",
-    "fastestPitStop": "mercedes",
     "sprint": [
       "antonelli",
       "hamilton",
@@ -589,7 +582,14 @@
       "stroll",
       "perez"
     ],
-    "driverOfTheDay": "leclerc"
+    "dnfs": [
+      "verstappen",
+      "albon",
+      "hulkenberg"
+    ],
+    "fastestLap": "antonelli",
+    "driverOfTheDay": "leclerc",
+    "fastestPitStop": "mercedes"
   },
   {
     "round": 10,
@@ -644,8 +644,8 @@
       "russell"
     ],
     "fastestLap": "norris",
-    "fastestPitStop": "williams",
-    "driverOfTheDay": "leclerc"
+    "driverOfTheDay": "leclerc",
+    "fastestPitStop": "williams"
   },
   {
     "round": 11,
@@ -700,8 +700,8 @@
       "bottas"
     ],
     "fastestLap": "leclerc",
-    "fastestPitStop": "mercedes",
-    "driverOfTheDay": "verstappen"
+    "driverOfTheDay": "verstappen",
+    "fastestPitStop": "mercedes"
   },
   {
     "round": 12,
@@ -747,16 +747,6 @@
       "perez",
       "sainz"
     ],
-    "dnfs": [
-      "albon",
-      "bottas",
-      "ocon",
-      "stroll",
-      "bearman",
-      "verstappen"
-    ],
-    "fastestLap": "leclerc",
-    "fastestPitStop": "alpine",
     "sprint": [
       "russell",
       "leclerc",
@@ -781,7 +771,17 @@
       "perez",
       "hulkenberg"
     ],
-    "driverOfTheDay": "norris"
+    "dnfs": [
+      "albon",
+      "bottas",
+      "ocon",
+      "stroll",
+      "bearman",
+      "verstappen"
+    ],
+    "fastestLap": "leclerc",
+    "driverOfTheDay": "norris",
+    "fastestPitStop": "alpine"
   },
   {
     "round": 13,
@@ -836,8 +836,8 @@
       "leclerc"
     ],
     "fastestLap": "antonelli",
-    "fastestPitStop": "sauber",
-    "driverOfTheDay": "antonelli"
+    "driverOfTheDay": "antonelli",
+    "fastestPitStop": "sauber"
   },
   {
     "round": 14,
@@ -892,8 +892,8 @@
       "hamilton"
     ],
     "fastestLap": "russell",
-    "fastestPitStop": "mercedes",
-    "driverOfTheDay": "verstappen"
+    "driverOfTheDay": "verstappen",
+    "fastestPitStop": "mercedes"
   },
   {
     "round": 15,
@@ -948,8 +948,8 @@
       "stroll"
     ],
     "fastestLap": "russell",
-    "fastestPitStop": "cadillac",
-    "driverOfTheDay": "verstappen"
+    "driverOfTheDay": "verstappen",
+    "fastestPitStop": "cadillac"
   },
   {
     "round": 16,
@@ -1004,8 +1004,8 @@
       "bottas"
     ],
     "fastestLap": "verstappen",
-    "fastestPitStop": "mclaren",
-    "driverOfTheDay": "verstappen"
+    "driverOfTheDay": "verstappen",
+    "fastestPitStop": "mclaren"
   },
   {
     "round": 17,
@@ -1053,14 +1053,6 @@
       "perez",
       "bottas"
     ],
-    "dnfs": [
-      "albon",
-      "stroll",
-      "colapinto",
-      "bortoletto"
-    ],
-    "fastestLap": "leclerc",
-    "fastestPitStop": "mercedes",
     "sprint": [
       "verstappen",
       "hamilton",
@@ -1076,7 +1068,15 @@
       "sainz",
       "lindblad"
     ],
-    "driverOfTheDay": "verstappen"
+    "dnfs": [
+      "albon",
+      "stroll",
+      "colapinto",
+      "bortoletto"
+    ],
+    "fastestLap": "leclerc",
+    "driverOfTheDay": "verstappen",
+    "fastestPitStop": "mercedes"
   },
   {
     "round": 18,
@@ -1131,8 +1131,8 @@
       "bearman"
     ],
     "fastestLap": "leclerc",
-    "fastestPitStop": "mclaren",
-    "driverOfTheDay": "leclerc"
+    "driverOfTheDay": "leclerc",
+    "fastestPitStop": "mclaren"
   },
   {
     "round": 19,
@@ -1187,8 +1187,8 @@
       "alonso"
     ],
     "fastestLap": "hamilton",
-    "fastestPitStop": "rb",
-    "driverOfTheDay": "verstappen"
+    "driverOfTheDay": "verstappen",
+    "fastestPitStop": "rb"
   },
   {
     "round": 20,
@@ -1298,7 +1298,62 @@
       "albon"
     ],
     "fastestLap": "lawson",
-    "fastestPitStop": "redbull",
-    "driverOfTheDay": "verstappen"
+    "driverOfTheDay": "verstappen",
+    "fastestPitStop": "redbull"
+  },
+  {
+    "round": 22,
+    "qualifying": [
+      "russell",
+      "antonelli",
+      "norris",
+      "piastri",
+      "hadjar",
+      "verstappen",
+      "leclerc",
+      "lindblad",
+      "hamilton",
+      "lawson",
+      "bearman",
+      "gasly",
+      "bortoletto",
+      "colapinto",
+      "hulkenberg",
+      "sainz",
+      "albon",
+      "rafael_camara",
+      "alonso",
+      "stroll",
+      "bottas",
+      "perez"
+    ],
+    "race": [
+      "antonelli",
+      "russell",
+      "piastri",
+      "verstappen",
+      "norris",
+      "hamilton",
+      "leclerc",
+      "hadjar",
+      "lawson",
+      "bortoletto",
+      "bearman",
+      "hulkenberg",
+      "colapinto",
+      "gasly",
+      "sainz",
+      "rafael_camara",
+      "albon",
+      "perez",
+      "bottas"
+    ],
+    "dnfs": [
+      "alonso",
+      "stroll",
+      "lindblad"
+    ],
+    "fastestLap": "antonelli",
+    "fastestPitStop": "astonmartin"
   }
 ]
