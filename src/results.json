@@ -1356,5 +1356,32 @@
     "fastestLap": "antonelli",
     "driverOfTheDay": "piastri",
     "fastestPitStop": "astonmartin"
+  },
+  {
+    "round": 23,
+    "qualifying": [
+      "hadjar",
+      "antonelli",
+      "russell",
+      "verstappen",
+      "piastri",
+      "hamilton",
+      "norris",
+      "leclerc",
+      "lindblad",
+      "lawson",
+      "gasly",
+      "hulkenberg",
+      "colapinto",
+      "bearman",
+      "sainz",
+      "bortoletto",
+      "albon",
+      "rafael_camara",
+      "alonso",
+      "stroll",
+      "bottas",
+      "perez"
+    ]
   }
 ]
