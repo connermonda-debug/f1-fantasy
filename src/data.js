@@ -82,6 +82,20 @@ export const SCORING = {
   constructorChampion: 50,
 };
 
+// === SEASON-END CHAMPIONS ===
+// Set once the season is mathematically decided. Drives the two end-of-season
+// bonuses in SCORING (driverChampion / constructorChampion).
+//
+// 2026 final, confirmed from the Jolpica standings endpoints after round 23:
+//   WDC: Kimi Antonelli  442 pts (101 clear of Verstappen)
+//   WCC: Mercedes        734 pts (189 clear of Ferrari)
+//
+// Leave either value null while undecided — the bonus is simply not awarded.
+export const CHAMPIONS = {
+  driver: 'antonelli',      // driver key, or null
+  constructor: 'mercedes',  // constructor key, or null
+};
+
 // === 2026 RACE CALENDAR ===
 export const CALENDAR = [
   { round: 1,   name: 'Australian Grand Prix',        location: 'Melbourne',  circuit: 'Albert Park',             date: '2026-03-08', sprint: false },

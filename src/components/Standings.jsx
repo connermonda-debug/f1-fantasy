@@ -1,4 +1,4 @@
-import { RESULTS, CALENDAR } from '../data'
+import { RESULTS, CALENDAR, DRIVERS, CONSTRUCTORS } from '../data'
 
 export default function Standings({ standings }) {
   const maxPoints = Math.max(...standings.map(s => s.totalPoints), 1)
@@ -65,6 +65,22 @@ export default function Standings({ standings }) {
                   style={{ width: `${(team.totalPoints / maxPoints) * 100}%` }}
                 />
               </div>
+              {(team.seasonBonuses?.driverChampion || team.seasonBonuses?.constructorChampion) && (
+                <div className="season-bonus-row">
+                  {team.seasonBonuses.driverChampion && (
+                    <span className="season-bonus-tag" title="Drivers' Champion">
+                      {DRIVERS[team.seasonBonuses.driverChampion.driver]?.short} WDC
+                      {' +'}{team.seasonBonuses.driverChampion.points}
+                    </span>
+                  )}
+                  {team.seasonBonuses.constructorChampion && (
+                    <span className="season-bonus-tag" title="Constructors' Champion">
+                      {CONSTRUCTORS[team.seasonBonuses.constructorChampion.constructor]?.name} WCC
+                      {' +'}{team.seasonBonuses.constructorChampion.points}
+                    </span>
+                  )}
+                </div>
+              )}
             </div>
           )
         })}

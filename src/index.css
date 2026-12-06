@@ -1478,3 +1478,24 @@ select option {
     gap: var(--space-sm);
   }
 }
+
+/* Season-end championship bonus badges (standings hero cards) */
+.season-bonus-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.season-bonus-tag {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 7px;
+  border-radius: 3px;
+  color: var(--card-color, var(--f1-red));
+  background: color-mix(in srgb, var(--card-color, #E10600) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--card-color, #E10600) 35%, transparent);
+  white-space: nowrap;
+}

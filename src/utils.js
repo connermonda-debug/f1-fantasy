@@ -1,6 +1,6 @@
 // F1 Fantasy League — Scoring Engine
 
-import { DRIVERS, FANTASY_TEAMS, CONSTRUCTORS, SCORING, RESULTS } from './data';
+import { DRIVERS, FANTASY_TEAMS, CONSTRUCTORS, SCORING, RESULTS, CHAMPIONS } from './data';
 
 /**
  * Get constructor pairs for a fantasy team
@@ -143,6 +143,41 @@ export function calculateStandings() {
         standings[teamKey].driverTotals[dKey] += dResult.points;
       }
     }
+  }
+
+  // Season-end championship bonuses.
+  //
+  // Driver Champion (+25) is a DRIVER bonus: it goes to whichever team drafted
+  // the champion, same as fastest lap or DOTD.
+  //
+  // Constructor Champion (+50) is a CONSTRUCTOR bonus, so it follows the rule
+  // stated on the Rules tab and already used for fastest pit stop: the team
+  // must hold BOTH of that constructor's drivers. If the champion's pair is
+  // split across teams, nobody is awarded it.
+  for (const [teamKey, team] of Object.entries(FANTASY_TEAMS)) {
+    const bonuses = {};
+
+    if (CHAMPIONS.driver && team.drivers.includes(CHAMPIONS.driver)) {
+      standings[teamKey].totalPoints += SCORING.driverChampion;
+      standings[teamKey].driverTotals[CHAMPIONS.driver] += SCORING.driverChampion;
+      bonuses.driverChampion = {
+        driver: CHAMPIONS.driver,
+        points: SCORING.driverChampion,
+      };
+    }
+
+    if (CHAMPIONS.constructor) {
+      const pairs = getConstructorPairs(team.drivers);
+      if (pairs.includes(CHAMPIONS.constructor)) {
+        standings[teamKey].totalPoints += SCORING.constructorChampion;
+        bonuses.constructorChampion = {
+          constructor: CHAMPIONS.constructor,
+          points: SCORING.constructorChampion,
+        };
+      }
+    }
+
+    standings[teamKey].seasonBonuses = bonuses;
   }
 
   // Sort by total points descending
