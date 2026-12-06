@@ -1382,6 +1382,34 @@
       "stroll",
       "bottas",
       "perez"
-    ]
+    ],
+    "race": [
+      "verstappen",
+      "piastri",
+      "antonelli",
+      "norris",
+      "russell",
+      "hamilton",
+      "leclerc",
+      "hadjar",
+      "gasly",
+      "bearman",
+      "colapinto",
+      "hulkenberg",
+      "lawson",
+      "sainz",
+      "rafael_camara",
+      "alonso",
+      "albon",
+      "stroll",
+      "perez"
+    ],
+    "dnfs": [
+      "bortoletto",
+      "bottas",
+      "lindblad"
+    ],
+    "fastestLap": "verstappen",
+    "fastestPitStop": "williams"
   }
 ]
